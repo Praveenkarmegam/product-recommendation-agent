@@ -1,0 +1,6 @@
+google-genai
+python-dotenv
+pandas
+numpy
+sentence-transformers
+scikit-learn

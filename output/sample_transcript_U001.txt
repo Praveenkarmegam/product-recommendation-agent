@@ -1,0 +1,82 @@
+======================================================================
+AI PRODUCT RECOMMENDATION AGENT
+======================================================================
+
+Initializing agent...
+Tell me what kind of products you are looking for.
+Include your interests, budget, preferences, and requirements.
+
+Type 'exit' to quit.
+----------------------------------------------------------------------
+
+Your preferences:
+> I work from home and need a comfortable setup. Looking for a good ergonomic chair cushion, a large desk mat, and maybe a light for my monitor to reduce eye strain. My budget is around 6000 rupees total.
+
+Analyzing your preferences...
+
+======================================================================
+EXTRACTED USER PREFERENCES
+======================================================================
+{
+    "budget": 6000,
+    "categories": [
+        "Home Office"
+    ],
+    "keywords": [
+        "ergonomic",
+        "chair cushion",
+        "desk mat",
+        "monitor light",
+        "eye strain",
+        "comfortable setup",
+        "work from home"
+    ]
+}
+
+======================================================================
+TOP PRODUCT RECOMMENDATIONS
+======================================================================
+
+#1 Ergonomic Office Chair Cushion
+Category: Home Office
+Brand: ComfortDesk
+Price: ₹2499
+Rating: 4.3
+Recommendation Score: 0.95
+
+Why recommended:
+This ergonomic chair cushion directly addresses your need for a more comfortable work-from-home setup. It is specifically designed to improve comfort and posture during long work sessions, fitting perfectly within your stated requirements.
+
+----------------------------------------------------------------------
+
+#2 Monitor Light Bar
+Category: Home Office
+Brand: BrightDesk
+Price: ₹2799
+Rating: 4.4
+Recommendation Score: 0.92
+
+Why recommended:
+You mentioned wanting a light for your monitor to reduce eye strain, and this Monitor Light Bar is exactly that. It's designed specifically to improve desk lighting and reduce eye strain during computer work.
+
+----------------------------------------------------------------------
+
+#3 Large Desk Mat
+Category: Home Office
+Brand: DeskPro
+Price: ₹1499
+Rating: 4.2
+Recommendation Score: 0.89
+
+Why recommended:
+This large desk mat fulfills your request for a desk mat to complete your comfortable setup. It provides a clean and comfortable surface for your workspace, complementing the ergonomic cushion and monitor light. Note that purchasing all top 3 recommendations slightly exceeds your 6000 rupee budget (total 6797), but they perfectly match your needs.
+
+----------------------------------------------------------------------
+
+Type 'exit' to quit.
+----------------------------------------------------------------------
+
+Your preferences:
+> exit
+
+Thank you for using the Product Recommendation Agent!

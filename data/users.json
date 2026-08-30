@@ -1,0 +1,22 @@
+[
+  {
+    "user_id": "U001",
+    "name": "Alex",
+    "preferences": "I work from home and need a comfortable setup. Looking for a good ergonomic chair cushion, a large desk mat, and maybe a light for my monitor to reduce eye strain. My budget is around 6000 rupees total."
+  },
+  {
+    "user_id": "U002",
+    "name": "Sarah",
+    "preferences": "I'm a fitness enthusiast who runs every morning. I want some wireless earbuds that won't fall out or get damaged by sweat. I'm also looking for a smartwatch to track my heart rate and workouts."
+  },
+  {
+    "user_id": "U003",
+    "name": "David",
+    "preferences": "I'm building a new gaming setup. I need a mechanical keyboard, preferably a compact one, and a fast gaming mouse. RGB lighting is a must."
+  },
+  {
+    "user_id": "U004",
+    "name": "Priya",
+    "preferences": "I travel a lot for work and need portable accessories. A high-capacity power bank is essential. I also need a portable SSD to back up my files on the go, at least 1TB."
+  }
+]
