@@ -1,6 +1,6 @@
 # Product Recommendation Agent
 
-A sophisticated AI-powered agent built for the 24-Hour AI Agent Challenge (Junior AI Research Associate) by Rooman Technologies Pvt. Ltd.
+A sophisticated AI-powered agent.
 
 This agent takes natural language user preferences as input, parses them to understand constraints like budget and required features, and returns an ordered list of personalized product recommendations using a hybrid semantic and keyword-based filtering approach.
 
@@ -70,3 +70,7 @@ I chose a **Hybrid Semantic + Keyword Recommender** approach combined with an **
 - **Vector Database**: For a larger catalogue (e.g., 100,000+ items), computing cosine similarities in memory using NumPy/scikit-learn would bottleneck. I would migrate to a proper vector database like Pinecone or ChromaDB.
 - **Conversational Memory**: Add a multi-turn memory system so users could say "Actually, show me cheaper options" as a follow-up.
 - **Evaluation Pipeline**: Implement an automated LLM-as-a-judge evaluation suite to test the quality of recommendations against a golden dataset of queries.
+
+---
+
+⭐ **If you find this project useful or interesting, please consider giving it a star on GitHub!** ⭐
